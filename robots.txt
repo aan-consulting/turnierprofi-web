@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /app/impressum.html
+Disallow: /app/datenschutz.html
+Sitemap: https://turnierprofi.de/sitemap.xml

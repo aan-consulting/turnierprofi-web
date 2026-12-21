@@ -1,2 +1,4 @@
-# turnierprofi-web
-turnierprofi.de – Webseite und Web-App (nur gebaute Dateien, Code liegt privat)
+# turnierprofi.de
+
+Öffentliche Webseite (Startseite) und Web-App (`/app/`) von Turnierprofi.
+Die App wird im privaten Repo `aan-consulting/anpfiff` gebaut: `./deploy-web.sh ../turnierprofi-web`.
