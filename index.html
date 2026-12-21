@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Turnierprofi – Turnierplaner für Fußball in Halle &amp; auf dem Platz</title>
+<title>Turnierprofi – Turnierplaner für Fußball, Handball, Volleyball, Padel &amp; mehr</title>
 <meta name="description" content="Turnierprofi plant dein Turnier in 2 Minuten – Fußball, Handball, Volleyball, Padel und mehr: Gruppen, Liga, K.o., mehrere Felder mit eigener Hallenzeit, Live-Ergebnisse, Schiri-Links, Beamer-Ansicht und Zuschauer-Link. Ohne Anmeldung – im Browser, auf Android und Windows.">
 <link rel="canonical" href="https://turnierprofi.de/">
 <meta name="theme-color" content="#06090a">
@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="Turnierprofi">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://turnierprofi.de/">
-<meta property="og:title" content="Turnierprofi – Dein Turnier. Anpfiff in 2 Minuten.">
+<meta property="og:title" content="Turnierprofi – Jedes Turnier in 2 Minuten geplant">
 <meta property="og:description" content="Spielplan für mehrere Felder, Live-Ergebnisse, Schiri-Links und Beamer-Ansicht. Ohne Anmeldung.">
 <meta property="og:image" content="https://turnierprofi.de/img/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -23,271 +23,53 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Turnierprofi","applicationCategory":"SportsApplication","operatingSystem":"Web, Android, Windows, iOS (Web-App)","url":"https://turnierprofi.de/","inLanguage":"de","description":"Turnierplaner für Fußballturniere: Gruppen, Liga, K.o., mehrere Felder, Live-Ergebnisse, Schiri- und Zuschauer-Links.","publisher":{"@type":"Organization","name":"AAN Consulting GmbH","address":{"@type":"PostalAddress","streetAddress":"Pillauer Straße 64G","postalCode":"22047","addressLocality":"Hamburg","addressCountry":"DE"}}}
 </script>
-<style>
-@font-face{font-family:'Barlow Condensed';font-style:italic;font-weight:700;font-display:swap;src:url(/fonts/barlow-condensed-latin-700-italic.woff2) format('woff2')}
-@font-face{font-family:'Barlow Condensed';font-style:italic;font-weight:800;font-display:swap;src:url(/fonts/barlow-condensed-latin-800-italic.woff2) format('woff2')}
-@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Manrope';font-weight:400;font-display:swap;src:url(/fonts/manrope-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Manrope';font-weight:500;font-display:swap;src:url(/fonts/manrope-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Manrope';font-weight:600;font-display:swap;src:url(/fonts/manrope-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Manrope';font-weight:700;font-display:swap;src:url(/fonts/manrope-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Manrope';font-weight:800;font-display:swap;src:url(/fonts/manrope-latin-800-normal.woff2) format('woff2')}
-:root{--bg:#06090a;--bg2:#0a1011;--card:#0c1314;--card2:#111a1b;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--tx:#eef4ef;--tx2:#a9b7b0;--mut:#6d7e78;--acc:#c8ff3d;--acc2:#2de38a;--ink:#0b1300;
---fc:'Barlow Condensed','Arial Narrow',sans-serif;--fb:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;--w:1180px;--r:22px}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--tx);font:500 17px/1.6 var(--fb);overflow-x:hidden;-webkit-font-smoothing:antialiased}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit}
-.wrap{width:min(var(--w),100% - 40px);margin-inline:auto}
-.h,.h1,.h2,.h3{font-family:var(--fc);font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;line-height:.92;margin:0}
-.h1{font-size:clamp(52px,8.6vw,112px)}
-.h2{font-size:clamp(40px,5.6vw,72px)}
-.h3{font-size:clamp(24px,2.4vw,30px);line-height:1}
-.acc{color:var(--acc)}
-.lead{font-size:clamp(17px,1.6vw,20px);color:var(--tx2);max-width:640px}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 13px/1 var(--fb);letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:22px}
-.eyebrow::before{content:"";width:26px;height:2px;background:var(--acc);border-radius:2px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 26px;border-radius:16px;font:800 16px/1 var(--fb);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,box-shadow .2s ease,background .2s}
-.btn svg{width:20px;height:20px;flex:none}
-.btn-p{background:var(--acc);color:var(--ink);box-shadow:0 14px 40px -12px rgba(200,255,61,.6),inset 0 -2px 0 rgba(0,0,0,.12)}
-.btn-p:hover{transform:translateY(-2px);box-shadow:0 20px 50px -14px rgba(200,255,61,.75)}
-.btn-g{background:rgba(255,255,255,.05);border-color:var(--line2);color:var(--tx)}
-.btn-g:hover{background:rgba(255,255,255,.09)}
-.btn-sm{height:44px;padding:0 18px;border-radius:13px;font-size:15px}
-svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-
-/* Nav */
-.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .25s,border-color .25s,backdrop-filter .25s;border-bottom:1px solid transparent}
-.nav.s{background:rgba(6,9,10,.78);backdrop-filter:saturate(160%) blur(16px);-webkit-backdrop-filter:saturate(160%) blur(16px);border-color:var(--line)}
-.nav-in{display:flex;align-items:center;gap:28px;height:74px}
-.logo{display:flex;align-items:center;gap:11px;text-decoration:none;font:800 italic 25px/1 var(--fc);text-transform:uppercase;letter-spacing:.01em}
-.mark{width:36px;height:36px;border-radius:11px;background:var(--acc);color:var(--ink);display:grid;place-items:center;box-shadow:0 8px 24px -6px rgba(200,255,61,.55)}
-.mark svg{width:22px;height:22px;stroke-width:2.2}
-.nav-l{display:flex;gap:4px;margin-left:auto}
-.nav-l a{padding:9px 13px;border-radius:10px;text-decoration:none;color:var(--tx2);font-weight:600;font-size:15px}
-.nav-l a:hover{color:var(--tx);background:rgba(255,255,255,.05)}
-.burger{display:none;margin-left:auto;width:46px;height:46px;border-radius:13px;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--tx);place-items:center}
-.burger svg{width:22px;height:22px}
-@media(max-width:960px){
-  .nav-l{position:fixed;inset:74px 0 auto;flex-direction:column;background:rgba(6,9,10,.97);backdrop-filter:blur(16px);padding:14px 20px 24px;border-bottom:1px solid var(--line);display:none}
-  .nav.open .nav-l{display:flex}.nav.open{background:rgba(6,9,10,.97)}
-  .nav-l a{font-size:18px;padding:14px 12px}
-  .burger{display:grid}.nav-cta{display:none}
-}
-
-/* Hero */
-.hero{position:relative;padding:150px 0 90px;overflow:hidden;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
- radial-gradient(900px 520px at 78% 18%,rgba(200,255,61,.16),transparent 62%),
- radial-gradient(700px 500px at 8% 85%,rgba(45,227,138,.10),transparent 60%)}
-.pitch{position:absolute;inset:0;z-index:-1;opacity:.5;-webkit-mask-image:radial-gradient(80% 70% at 60% 40%,#000 25%,transparent 75%);mask-image:radial-gradient(80% 70% at 60% 40%,#000 25%,transparent 75%)}
-.hero-g{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
-.hero .lead{margin:28px 0 36px}
-.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
-.chip{display:inline-flex;align-items:center;gap:9px;padding:8px 14px 8px 10px;border-radius:99px;border:1px solid var(--line2);background:rgba(255,255,255,.04);font-size:14px;font-weight:600;color:var(--tx2);margin-bottom:26px}
-.chip b{background:var(--acc);color:var(--ink);font-size:12px;padding:3px 8px;border-radius:99px;font-weight:800;letter-spacing:.02em}
-.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;color:var(--tx2);font-size:14.5px;font-weight:600}
-.trust span{display:inline-flex;align-items:center;gap:8px}
-.trust svg{width:18px;height:18px;color:var(--acc2)}
-.stage{position:relative;height:640px}
-.phone{position:absolute;width:300px;aspect-ratio:9/16;border-radius:40px;padding:10px;background:linear-gradient(145deg,#2a3333,#0d1414);box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 50px 100px -30px rgba(0,0,0,.9),0 30px 80px -40px rgba(200,255,61,.35)}
-.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:31px}
-.phone::after{content:"";position:absolute;top:19px;left:50%;translate:-50% 0;width:80px;height:20px;border-radius:20px;background:#050808}
-.stage .phone.a{right:150px;top:10px;rotate:-5deg;z-index:2}
-.stage .phone.b{right:-10px;top:80px;rotate:6deg;width:270px;opacity:.95}
-.float{position:absolute;z-index:3;background:rgba(12,19,20,.88);backdrop-filter:blur(12px);border:1px solid var(--line2);border-radius:18px;padding:14px 16px;box-shadow:0 30px 60px -30px rgba(0,0,0,.9);font-size:14px;font-weight:600}
-.float .k{font:800 italic 30px/1 var(--fc);color:var(--acc)}
-.float small{display:block;color:var(--tx2);font-weight:600;font-size:12.5px;margin-top:3px}
-.f1{left:0;top:130px;animation:bob 6s ease-in-out infinite}
-.f2{left:40px;bottom:70px;animation:bob 7s ease-in-out -2s infinite;display:flex;gap:12px;align-items:center}
-.f2 .dot{width:10px;height:10px;border-radius:50%;background:#ff5a5a;box-shadow:0 0 0 0 rgba(255,90,90,.6);animation:pulse 1.6s infinite}
-@keyframes bob{50%{transform:translateY(-12px)}}
-@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(255,90,90,0)}100%{box-shadow:0 0 0 0 rgba(255,90,90,0)}}
-@media(max-width:1020px){.hero-g{grid-template-columns:1fr}.stage{height:560px;max-width:560px;margin:10px auto 0;width:100%}.stage .phone.a{right:auto;left:calc(50% - 250px)}.stage .phone.b{right:calc(50% - 270px)}}
-@media(max-width:560px){.hero{padding-top:118px}.stage{height:470px}.phone{width:230px;border-radius:32px;padding:8px}.phone img{border-radius:25px}.stage .phone.b{width:205px;right:-6px;top:60px}.stage .phone.a{left:0}.f1{left:auto;right:0;top:auto;bottom:8px}.f2{display:none}.btn{width:100%}}
-
-/* Ticker */
-.ticker{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;white-space:nowrap}
-.ticker-t{display:inline-flex;gap:46px;padding:20px 0;animation:tick 38s linear infinite}
-.ticker span{font:700 italic 22px/1 var(--fc);text-transform:uppercase;color:var(--tx2);display:inline-flex;align-items:center;gap:46px}
-.ticker span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc)}
-@keyframes tick{to{transform:translateX(-50%)}}
-
-section{position:relative}
-.sec{padding:120px 0}
-.sec-h{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:56px;flex-wrap:wrap}
-.sec-h .lead{margin:0}
-
-/* USP */
-.usp{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.usp-v{position:relative;display:flex;justify-content:center}
-.usp-v .phone{position:relative;width:320px}
-.win{margin-top:34px;display:grid;gap:12px}
-.wrow{display:grid;grid-template-columns:86px 1fr;gap:16px;align-items:center;font-weight:700;font-size:15px}
-.wbar{height:42px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--line);position:relative;overflow:hidden}
-.wbar i{position:absolute;inset:4px auto 4px 4px;border-radius:9px;background:linear-gradient(90deg,var(--acc),var(--acc2));display:flex;align-items:center;padding-left:12px;color:var(--ink);font-style:normal;font-weight:800;font-size:13px;width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
-.in .wbar i{width:var(--w)}
-.usp ul{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:14px}
-.usp li{display:flex;gap:14px;color:var(--tx2)}
-.usp li b{color:var(--tx)}
-.tick{flex:none;width:26px;height:26px;border-radius:8px;background:rgba(200,255,61,.12);color:var(--acc);display:grid;place-items:center;margin-top:1px}
-.tick svg{width:16px;height:16px;stroke-width:3}
-@media(max-width:960px){.usp{grid-template-columns:1fr}.usp-v{order:2}}
-
-/* Features */
-.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.fc{position:relative;padding:30px 28px 30px;border-radius:var(--r);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--line);overflow:hidden;transition:border-color .25s,transform .25s}
-.fc:hover{border-color:rgba(200,255,61,.35);transform:translateY(-3px)}
-.fc .ico{width:50px;height:50px;border-radius:15px;background:rgba(200,255,61,.1);color:var(--acc);display:grid;place-items:center;margin-bottom:22px;border:1px solid rgba(200,255,61,.18)}
-.fc .ico svg{width:25px;height:25px}
-.fc h3{margin-bottom:10px}
-.fc p{margin:0;color:var(--tx2);font-size:15.5px}
-.fc.big{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
-.fc.big img{border-radius:14px;border:1px solid var(--line2)}
-@media(max-width:960px){.feat{grid-template-columns:1fr 1fr}.fc.big{grid-column:span 2}}
-@media(max-width:640px){.feat{grid-template-columns:1fr}.fc.big{grid-column:auto;grid-template-columns:1fr}}
-
-/* Live trio */
-.live{background:linear-gradient(180deg,var(--bg),var(--bg2) 30%,var(--bg2) 70%,var(--bg))}
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.role{text-align:center}
-.role .phone{position:relative;width:100%;max-width:290px;margin:0 auto 28px}
-.role .tag{display:inline-block;font:800 12px/1 var(--fb);letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:99px;background:rgba(200,255,61,.12);color:var(--acc);margin-bottom:14px}
-.role p{color:var(--tx2);margin:10px auto 0;max-width:330px;font-size:15.5px}
-.role:nth-child(2) .phone{transform:translateY(-26px)}
-@media(max-width:900px){.trio{grid-template-columns:1fr;gap:56px}.role:nth-child(2) .phone{transform:none}}
-
-/* Sports & pricing */
-.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
-.sc{padding:18px 18px 16px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.025)}.sc b{display:block;font:800 italic 24px/1 var(--fc);text-transform:uppercase}.sc small{color:var(--tx2);font-size:14px;display:block;margin-top:6px}
-.padel{margin-top:28px;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center;padding:40px;border-radius:28px;background:radial-gradient(500px 260px at 85% 0%,rgba(45,227,138,.18),transparent 70%),var(--card);border:1px solid rgba(45,227,138,.3)}
-.plist2{list-style:none;padding:0;margin:0;display:grid;gap:14px;font-weight:700}.plist2 li{display:flex;gap:12px;align-items:center}.plist2 svg{width:22px;height:22px;color:var(--acc2);flex:none;stroke-width:3}
-.price{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.price.two{grid-template-columns:1fr 1fr 1.3fr;margin-top:16px}
-.pc{position:relative;display:flex;flex-direction:column;padding:28px 24px;border-radius:var(--r);border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015))}
-.pc.hl{border-color:rgba(200,255,61,.5);background:linear-gradient(180deg,rgba(200,255,61,.12),rgba(200,255,61,.02));box-shadow:0 30px 70px -40px rgba(200,255,61,.5)}
-.pb{position:absolute;top:-12px;left:22px;background:var(--acc);color:var(--ink);font:800 12px/1 var(--fb);letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:99px}
-.pn{font:800 italic 28px/1 var(--fc);text-transform:uppercase}.pp{font:800 42px/1 var(--fb);margin:14px 0 18px;letter-spacing:-.02em}.pp small{font-size:14px;color:var(--mut);margin-left:6px;font-weight:600;letter-spacing:0}
-.pc ul{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:9px;color:var(--tx2);font-size:15px;flex:1}.pc li{padding-left:24px;position:relative}.pc li::before{content:"";position:absolute;left:2px;top:8px;width:11px;height:6px;border-left:2.5px solid var(--acc);border-bottom:2.5px solid var(--acc);rotate:-45deg}
-.offer2{display:flex;gap:16px;padding:28px 24px;border-radius:var(--r);border:1px dashed rgba(200,255,61,.4);background:rgba(200,255,61,.05)}.offer2 svg{width:30px;height:30px;color:var(--acc);flex:none}.offer2 b{font-size:18px}.offer2 p{margin:8px 0 0;color:var(--tx2);font-size:15px}.offer2 p b{font-size:inherit;color:var(--tx)}
-@media(max-width:1020px){.price{grid-template-columns:1fr 1fr}.price.two{grid-template-columns:1fr 1fr}.offer2{grid-column:1/-1}.padel{grid-template-columns:1fr;padding:30px}}
-@media(max-width:560px){.price,.price.two{grid-template-columns:1fr}}
-
-/* Steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
-.step{padding:28px 24px;border-radius:var(--r);border:1px solid var(--line);background:rgba(255,255,255,.02);position:relative}
-.step::before{counter-increment:s;content:counter(s);font:800 italic 84px/.8 var(--fc);color:transparent;-webkit-text-stroke:1.5px rgba(200,255,61,.55);display:block;margin-bottom:18px}
-.step p{color:var(--tx2);margin:10px 0 0;font-size:15.5px}
-@media(max-width:960px){.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.steps{grid-template-columns:1fr}}
-
-/* Gallery */
-.gtabs{display:inline-flex;padding:5px;border-radius:15px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
-.gtabs button{border:0;background:none;color:var(--tx2);font:700 15px/1 var(--fb);padding:12px 18px;border-radius:11px;cursor:pointer}
-.gtabs button.on{background:var(--acc);color:var(--ink)}
-.gal{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 26px;scrollbar-width:thin;scrollbar-color:#2a3434 transparent}
-.gal figure{margin:0;flex:none;scroll-snap-align:start}
-.gal figcaption{margin-top:14px;font-weight:700;font-size:15px;color:var(--tx2);text-align:center}
-.gal.ph figure{width:250px}
-.gal.ph img{width:100%;border-radius:26px;border:1px solid var(--line2);aspect-ratio:9/16;object-fit:cover;object-position:top}
-.gal.pc figure{width:min(820px,86vw)}
-.gal.pc img{width:100%;border-radius:16px;border:1px solid var(--line2);aspect-ratio:16/10;object-fit:cover;object-position:top}
-.gal[hidden]{display:none}
-
-/* Audience */
-.aud{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.au{padding:26px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
-.au .em{font-size:30px;line-height:1;margin-bottom:16px}
-.au p{color:var(--tx2);margin:8px 0 0;font-size:15px}
-@media(max-width:960px){.aud{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.aud{grid-template-columns:1fr}}
-
-/* Download */
-.dl{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.dc{display:flex;flex-direction:column;padding:28px 24px;border-radius:var(--r);border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015))}
-.dc.hl{border-color:rgba(200,255,61,.45);background:linear-gradient(180deg,rgba(200,255,61,.10),rgba(200,255,61,.02))}
-.dc .ico{width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.06);display:grid;place-items:center;margin-bottom:18px}
-.dc .ico svg{width:24px;height:24px}
-.dc p{color:var(--tx2);font-size:15px;margin:10px 0 22px;flex:1}
-.dc .btn{width:100%}
-.dc small{display:block;text-align:center;color:var(--mut);font-size:12.5px;margin-top:10px;font-weight:600}
-.soon{display:inline-block;font:800 11px/1 var(--fb);letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:99px;background:rgba(255,184,77,.14);color:#ffb84d;margin-left:8px;vertical-align:middle;font-style:normal}
-@media(max-width:1020px){.dl{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.dl{grid-template-columns:1fr}}
-
-/* FAQ */
-.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
-details{border-bottom:1px solid var(--line);padding:4px 0}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;font-weight:700;font-size:18px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.05);font:500 24px/1 var(--fb);color:var(--acc);transition:rotate .2s}
-details[open] summary::after{rotate:45deg}
-details p{margin:0 0 22px;color:var(--tx2);max-width:680px}
-@media(max-width:900px){.faq{grid-template-columns:1fr;gap:30px}}
-
-/* CTA */
-.cta{margin:40px 0 120px;border-radius:32px;padding:80px 40px;text-align:center;position:relative;overflow:hidden;background:radial-gradient(600px 300px at 50% 0%,rgba(200,255,61,.25),transparent 70%),var(--card);border:1px solid rgba(200,255,61,.25)}
-.cta .lead{margin:22px auto 34px}
-.cta .hero-cta{justify-content:center}
-
-footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--tx2);font-size:15px}
-.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
-.ft h4{margin:0 0 14px;color:var(--tx);font:700 14px/1 var(--fb);letter-spacing:.1em;text-transform:uppercase}
-.ft a{display:block;text-decoration:none;padding:5px 0}
-.ft a:hover{color:var(--acc)}
-.copy{margin-top:44px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13.5px;color:var(--mut)}
-@media(max-width:820px){.ft{grid-template-columns:1fr 1fr}}
-
-/* Reveal */
-.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
-.js .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="/css/site.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m12 7.2 4.3 3.1-1.6 5H9.3l-1.6-5z"/><path d="M12 7.2V2.6M16.3 10.3l4.3-1.5M14.7 15.3l2.7 3.7M9.3 15.3l-2.7 3.7M7.7 10.3 3.4 8.8"/></symbol>
-<symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
-<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-<symbol id="pitch" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M12 4.5v15"/><circle cx="12" cy="12" r="3"/><path d="M2.5 9h3v6h-3M21.5 9h-3v6h3"/></symbol>
-<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-<symbol id="trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4.5a3 3 0 0 0 3.5 4M16 6h3.5a3 3 0 0 1-3.5 4M12 13v4M8.5 20.5h7M9.5 17h5v3.5h-5z"/></symbol>
-<symbol id="live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><path d="M8.2 8.2a5.4 5.4 0 0 0 0 7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.3 5.3a9.5 9.5 0 0 0 0 13.4M18.7 5.3a9.5 9.5 0 0 1 0 13.4"/></symbol>
-<symbol id="whistle" viewBox="0 0 24 24"><path d="M3 10.5h9.5l2-3H21v4.5a6.5 6.5 0 1 1-13 0"/><circle cx="14.5" cy="13" r="2"/><path d="M7 4.5 8 7M11 3.5v3"/></symbol>
-<symbol id="eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
-<symbol id="tv" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="13" rx="2"/><path d="M8 21h8M12 17.5V21"/></symbol>
-<symbol id="table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.5h18M3 15h18M9 4v16"/></symbol>
-<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3"/></symbol>
-<symbol id="wifi" viewBox="0 0 24 24"><path d="M2 2l20 20M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 5-2.7M19 12.9a10 10 0 0 0-2.6-1.9M2 8.8a15 15 0 0 1 4.3-2.8M22 8.8A15 15 0 0 0 11 5"/><circle cx="12" cy="20" r=".8"/></symbol>
-<symbol id="lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
-<symbol id="share" viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4M8.2 13.2l7.6 4"/></symbol>
-<symbol id="print" viewBox="0 0 24 24"><path d="M7 8V3.5h10V8M7 17H4.5a1.5 1.5 0 0 1-1.5-1.5v-6A1.5 1.5 0 0 1 4.5 8h15A1.5 1.5 0 0 1 21 9.5v6a1.5 1.5 0 0 1-1.5 1.5H17"/><rect x="7" y="13.5" width="10" height="7" rx="1"/></symbol>
-<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.7 2.6 4 5.8 4 9.5s-1.3 6.9-4 9.5c-2.7-2.6-4-5.8-4-9.5s1.3-6.9 4-9.5z"/></symbol>
-<symbol id="android" viewBox="0 0 24 24"><path d="M5 10.5a7 7 0 0 1 14 0V17a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 17zM5 12h14M7.5 4.5 9 6.8M16.5 4.5 15 6.8"/><circle cx="9.5" cy="9" r=".6"/><circle cx="14.5" cy="9" r=".6"/></symbol>
-<symbol id="win" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.5v7H3zM13 4.2 21 3v8.5h-8zM3 12.5h7.5v7L3 18.5zM13 12.5h8V21l-8-1.2z"/></symbol>
-<symbol id="apple" viewBox="0 0 24 24"><path d="M16.4 12.7c0-2.4 2-3.5 2.1-3.6a4.5 4.5 0 0 0-3.5-1.9c-1.5-.2-2.9.9-3.7.9s-1.9-.9-3.2-.8A4.7 4.7 0 0 0 4.2 9.7c-1.7 2.9-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8 2.1-1.2 2.9-2.4a10 10 0 0 0 1.3-2.7 4.2 4.2 0 0 1-2.5-4zM14 5.6A4.2 4.2 0 0 0 15 2.5a4.3 4.3 0 0 0-2.8 1.4 4 4 0 0 0-1 3 3.6 3.6 0 0 0 2.8-1.3z"/></symbol>
-<symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-<symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></symbol>
-<symbol id="image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></symbol>
-<symbol id="camera" viewBox="0 0 24 24"><path d="M3 8.5A1.5 1.5 0 0 1 4.5 7h2.3l1.7-2.5h7l1.7 2.5h2.3A1.5 1.5 0 0 1 21 8.5V18a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18z"/><circle cx="12" cy="13" r="3.6"/></symbol>
-<symbol id="racket" viewBox="0 0 24 24"><ellipse cx="9.5" cy="9.5" rx="6" ry="6.5" transform="rotate(-45 9.5 9.5)"/><path d="m13.8 13.8 6 6M7 7l5 5M10 6l-4 4"/><circle cx="19" cy="5" r="1.6"/></symbol>
-<symbol id="download" viewBox="0 0 24 24"><path d="M12 3.5v12M7 11l5 5 5-5M4.5 20.5h15"/></symbol>
+<symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m12 7.2 4.3 3.1-1.6 5H9.3l-1.6-5z"/><path d="M12 7.2V2.6M16.3 10.3l4.3-1.5M14.7 15.3l2.7 3.7M9.3 15.3l-2.7 3.7M7.7 10.3 3.4 8.8"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-pitch" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M12 4.5v15"/><circle cx="12" cy="12" r="3"/><path d="M2.5 9h3v6h-3M21.5 9h-3v6h3"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4.5a3 3 0 0 0 3.5 4M16 6h3.5a3 3 0 0 1-3.5 4M12 13v4M8.5 20.5h7M9.5 17h5v3.5h-5z"/></symbol>
+<symbol id="i-live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><path d="M8.2 8.2a5.4 5.4 0 0 0 0 7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.3 5.3a9.5 9.5 0 0 0 0 13.4M18.7 5.3a9.5 9.5 0 0 1 0 13.4"/></symbol>
+<symbol id="i-whistle" viewBox="0 0 24 24"><path d="M3 10.5h9.5l2-3H21v4.5a6.5 6.5 0 1 1-13 0"/><circle cx="14.5" cy="13" r="2"/><path d="M7 4.5 8 7M11 3.5v3"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-tv" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="13" rx="2"/><path d="M8 21h8M12 17.5V21"/></symbol>
+<symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.5h18M3 15h18M9 4v16"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3"/></symbol>
+<symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 2l20 20M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 5-2.7M19 12.9a10 10 0 0 0-2.6-1.9M2 8.8a15 15 0 0 1 4.3-2.8M22 8.8A15 15 0 0 0 11 5"/><circle cx="12" cy="20" r=".8"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4M8.2 13.2l7.6 4"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3.5h10V8M7 17H4.5a1.5 1.5 0 0 1-1.5-1.5v-6A1.5 1.5 0 0 1 4.5 8h15A1.5 1.5 0 0 1 21 9.5v6a1.5 1.5 0 0 1-1.5 1.5H17"/><rect x="7" y="13.5" width="10" height="7" rx="1"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.7 2.6 4 5.8 4 9.5s-1.3 6.9-4 9.5c-2.7-2.6-4-5.8-4-9.5s1.3-6.9 4-9.5z"/></symbol>
+<symbol id="i-android" viewBox="0 0 24 24"><path d="M5 10.5a7 7 0 0 1 14 0V17a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 17zM5 12h14M7.5 4.5 9 6.8M16.5 4.5 15 6.8"/><circle cx="9.5" cy="9" r=".6"/><circle cx="14.5" cy="9" r=".6"/></symbol>
+<symbol id="i-win" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.5v7H3zM13 4.2 21 3v8.5h-8zM3 12.5h7.5v7L3 18.5zM13 12.5h8V21l-8-1.2z"/></symbol>
+<symbol id="i-apple" viewBox="0 0 24 24"><path d="M16.4 12.7c0-2.4 2-3.5 2.1-3.6a4.5 4.5 0 0 0-3.5-1.9c-1.5-.2-2.9.9-3.7.9s-1.9-.9-3.2-.8A4.7 4.7 0 0 0 4.2 9.7c-1.7 2.9-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8 2.1-1.2 2.9-2.4a10 10 0 0 0 1.3-2.7 4.2 4.2 0 0 1-2.5-4zM14 5.6A4.2 4.2 0 0 0 15 2.5a4.3 4.3 0 0 0-2.8 1.4 4 4 0 0 0-1 3 3.6 3.6 0 0 0 2.8-1.3z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 8.5A1.5 1.5 0 0 1 4.5 7h2.3l1.7-2.5h7l1.7 2.5h2.3A1.5 1.5 0 0 1 21 8.5V18a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18z"/><circle cx="12" cy="13" r="3.6"/></symbol>
+<symbol id="i-racket" viewBox="0 0 24 24"><ellipse cx="9.5" cy="9.5" rx="6" ry="6.5" transform="rotate(-45 9.5 9.5)"/><path d="m13.8 13.8 6 6M7 7l5 5M10 6l-4 4"/><circle cx="19" cy="5" r="1.6"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v12M7 11l5 5 5-5M4.5 20.5h15"/></symbol>
 </svg>
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="logo" href="#top" aria-label="Turnierprofi – Startseite"><span class="mark"><svg class="i"><use href="#ball"/></svg></span>Turnierprofi</a>
+    <a class="logo" href="/" aria-label="Turnierprofi – Startseite"><img src="/img/icon-192.png" alt="" width="38" height="38" class="logo-i">Turnierprofi</a>
     <nav class="nav-l" id="navl">
+      <div class="dd"><button class="dd-b" aria-expanded="false" aria-haspopup="true">Sportarten<svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="dd-m"><div class="dd-g"><a href="/sport/fussball/" class=""><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m12 7.2 4.3 3.1-1.6 5H9.3l-1.6-5z"/><path d="M12 7.2V2.6M16.3 10.3l4.3-1.5M14.7 15.3l2.7 3.7M9.3 15.3l-2.7 3.7M7.7 10.3 3.4 8.8"/></svg><span><b>Fußball</b><small>Hallencup, Rasen-Turnier, Jugend-Cup</small></span></a><a href="/sport/futsal/" class=""><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m12 7.2 4.3 3.1-1.6 5H9.3l-1.6-5z"/><path d="M12 7.2V2.6M16.3 10.3l4.3-1.5M14.7 15.3l2.7 3.7M9.3 15.3l-2.7 3.7M7.7 10.3 3.4 8.8"/></svg><span><b>Futsal</b><small>Futsal-Turniere mit Sechsmeterschießen</small></span></a><a href="/sport/handball/" class=""><svg class="i" viewBox="0 0 24 24"><circle cx="15.5" cy="5" r="2.3"/><path d="M9 21l2-6-3-3 2-5 4 2 3 4M6 11l4-4"/></svg><span><b>Handball</b><small>Kleinfeld- und Hallen-Handball</small></span></a><a href="/sport/hockey/" class=""><svg class="i" viewBox="0 0 24 24"><path d="M14 3 8.5 18.5a2 2 0 0 1-1.9 1.3H3.5"/><circle cx="17" cy="19" r="2"/></svg><span><b>Hallenhockey</b><small>Hallenhockey-Turniere</small></span></a><a href="/sport/basketball/" class=""><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5v19M5.5 5.2c3 2.4 3 11.2 0 13.6M18.5 5.2c-3 2.4-3 11.2 0 13.6"/></svg><span><b>Basketball</b><small>3x3 und 5x5 Turniere</small></span></a><a href="/sport/volleyball/" class=""><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5c-1 4.5.5 7 3.5 9.5M21.2 9.5c-4 .3-6.8 2-8.2 5.3M5 18.6c2-3.7 4.8-5.6 9-5.2M12 12 3.4 8.2"/></svg><span><b>Volleyball</b><small>Hallen-Volleyball mit Satzwertung</small></span></a><a href="/sport/beach/" class=""><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5c-1 4.5.5 7 3.5 9.5M21.2 9.5c-4 .3-6.8 2-8.2 5.3M5 18.6c2-3.7 4.8-5.6 9-5.2M12 12 3.4 8.2"/></svg><span><b>Beachvolleyball</b><small>Beach-Turniere im Sand</small></span></a><a href="/sport/padel/" class=""><svg class="i" viewBox="0 0 24 24"><path d="M10 3.5h4a4.5 4.5 0 0 1 4.5 4.5v3.2a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5V8A4.5 4.5 0 0 1 10 3.5z"/><path d="M10.5 16.2v4.3h3v-4.3"/><circle cx="10" cy="8.5" r=".7"/><circle cx="14" cy="8.5" r=".7"/><circle cx="12" cy="11.5" r=".7"/></svg><span><b>Padel</b><small>Americano, Mexicano und klassische Turniere</small></span></a><a href="/sport/tennis/" class=""><svg class="i" viewBox="0 0 24 24"><ellipse cx="9.5" cy="9.5" rx="6" ry="6.5" transform="rotate(-45 9.5 9.5)"/><path d="m13.8 13.8 6 6M7 7l5 5M10 6l-4 4"/><circle cx="19" cy="5" r="1.6"/></svg><span><b>Tennis</b><small>Doppel-Cups, Vereinsmeisterschaft, Americano</small></span></a><a href="/sport/badminton/" class=""><svg class="i" viewBox="0 0 24 24"><path d="M8 21a3 3 0 0 1-4.2-4.2l3-3 4.2 4.2zM9.5 14.5 17 4l3 3-10.5 7.5M14 6.5l3.5 3.5"/></svg><span><b>Badminton</b><small>Einzel- und Doppelturniere</small></span></a><a href="/sport/tischtennis/" class=""><svg class="i" viewBox="0 0 24 24"><path d="M14.5 4.2a6.3 6.3 0 0 1 0 8.9l-2.7 2.7-6.9-6.9 2.7-2.7a6.3 6.3 0 0 1 6.9-2z"/><path d="m7.4 12.3-3.6 3.6a1.6 1.6 0 0 0 0 2.3l2 2a1.6 1.6 0 0 0 2.3 0l3.6-3.6"/><circle cx="19" cy="18.5" r="2"/></svg><span><b>Tischtennis</b><small>Vereins- und Hobbyturniere</small></span></a></div><a class="dd-all" href="#sportarten">Alle Sportarten im Überblick →</a></div></div>
       <a href="#funktionen">Funktionen</a>
-      <a href="#hallenzeit">Hallenzeit</a>
-      <a href="#live">Live &amp; Schiri</a>
-            <a href="#sportarten">Sportarten</a>
+      <a href="#live-modus">Live &amp; Schiri</a>
       <a href="#preise">Preise</a>
       <a href="#faq">FAQ</a>
+      <a href="#apps">Download</a>
     </nav>
-    <a class="btn btn-p btn-sm nav-cta" href="/app/">App öffnen<svg class="i"><use href="#arrow"/></svg></a>
-    <button class="burger" id="burger" aria-label="Menü" aria-expanded="false"><svg class="i"><use href="#menu"/></svg></button>
+    <a class="btn btn-p btn-sm nav-cta" href="/app/">App öffnen<svg class="i"><use href="#i-arrow"/></svg></a>
+    <button class="burger" id="burger" aria-label="Menü" aria-expanded="false"><svg class="i"><use href="#i-menu"/></svg></button>
   </div>
 </header>
 
@@ -296,17 +78,18 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--tx2);fon
   <svg class="pitch" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="rgba(200,255,61,.22)" stroke-width="2"><rect x="80" y="80" width="1040" height="640" rx="6"/><path d="M600 80v640"/><circle cx="600" cy="400" r="92"/><rect x="80" y="250" width="150" height="300"/><rect x="970" y="250" width="150" height="300"/><rect x="80" y="330" width="56" height="140"/><rect x="1064" y="330" width="56" height="140"/></g></svg>
   <div class="wrap hero-g">
     <div>
-      <div class="chip rv"><b>NEU</b>Mehrere Felder mit eigener Hallenzeit</div>
-      <h1 class="h1 rv">Dein Turnier.<br><span class="acc">Anpfiff in<br>2 Minuten.</span></h1>
-      <p class="lead rv">Turnierprofi plant dein Fußballturnier automatisch: Spielplan für mehrere Felder, Live-Uhr, Tabellen, Finalrunde – und jeder in der Halle sieht die Ergebnisse in Echtzeit auf dem Handy.</p>
+      <div class="chip rv"><b>NEU</b>11 Sportarten – von Fußball bis Padel</div>
+      <h1 class="h1 rv">Jedes Turnier.<br><span class="acc">In 2 Minuten<br>geplant.</span></h1>
+      <p class="lead rv">Fußball, Handball, Volleyball, Basketball, Padel und mehr: Turnierprofi plant Gruppen, Liga, K.-o. oder Americano automatisch auf mehrere Felder – mit Live-Uhr, Tabellen, Finalrunde, und jeder in der Halle sieht die Ergebnisse in Echtzeit auf dem Handy.</p>
       <div class="hero-cta rv">
-        <a class="btn btn-p" href="/app/">Turnier planen<svg class="i"><use href="#arrow"/></svg></a>
-        <a class="btn btn-g" href="#download"><svg class="i"><use href="#download"/></svg>App herunterladen</a>
+        <a class="btn btn-p" href="/app/">Turnier planen<svg class="i"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-g" href="#apps"><svg class="i"><use href="#i-download"/></svg>App herunterladen</a>
       </div>
+<div class="hstrip rv"><span>Für</span><a href="/sport/fussball/"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m12 7.2 4.3 3.1-1.6 5H9.3l-1.6-5z"/><path d="M12 7.2V2.6M16.3 10.3l4.3-1.5M14.7 15.3l2.7 3.7M9.3 15.3l-2.7 3.7M7.7 10.3 3.4 8.8"/></svg>Fußball</a><a href="/sport/futsal/"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m12 7.2 4.3 3.1-1.6 5H9.3l-1.6-5z"/><path d="M12 7.2V2.6M16.3 10.3l4.3-1.5M14.7 15.3l2.7 3.7M9.3 15.3l-2.7 3.7M7.7 10.3 3.4 8.8"/></svg>Futsal</a><a href="/sport/handball/"><svg class="i" viewBox="0 0 24 24"><circle cx="15.5" cy="5" r="2.3"/><path d="M9 21l2-6-3-3 2-5 4 2 3 4M6 11l4-4"/></svg>Handball</a><a href="/sport/hockey/"><svg class="i" viewBox="0 0 24 24"><path d="M14 3 8.5 18.5a2 2 0 0 1-1.9 1.3H3.5"/><circle cx="17" cy="19" r="2"/></svg>Hallenhockey</a><a href="/sport/basketball/"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5v19M5.5 5.2c3 2.4 3 11.2 0 13.6M18.5 5.2c-3 2.4-3 11.2 0 13.6"/></svg>Basketball</a><a href="/sport/volleyball/"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5c-1 4.5.5 7 3.5 9.5M21.2 9.5c-4 .3-6.8 2-8.2 5.3M5 18.6c2-3.7 4.8-5.6 9-5.2M12 12 3.4 8.2"/></svg>Volleyball</a><a href="/sport/beach/"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5c-1 4.5.5 7 3.5 9.5M21.2 9.5c-4 .3-6.8 2-8.2 5.3M5 18.6c2-3.7 4.8-5.6 9-5.2M12 12 3.4 8.2"/></svg>Beachvolleyball</a><a href="/sport/padel/"><svg class="i" viewBox="0 0 24 24"><path d="M10 3.5h4a4.5 4.5 0 0 1 4.5 4.5v3.2a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5V8A4.5 4.5 0 0 1 10 3.5z"/><path d="M10.5 16.2v4.3h3v-4.3"/><circle cx="10" cy="8.5" r=".7"/><circle cx="14" cy="8.5" r=".7"/><circle cx="12" cy="11.5" r=".7"/></svg>Padel</a><a href="/sport/tennis/"><svg class="i" viewBox="0 0 24 24"><ellipse cx="9.5" cy="9.5" rx="6" ry="6.5" transform="rotate(-45 9.5 9.5)"/><path d="m13.8 13.8 6 6M7 7l5 5M10 6l-4 4"/><circle cx="19" cy="5" r="1.6"/></svg>Tennis</a><a href="/sport/badminton/"><svg class="i" viewBox="0 0 24 24"><path d="M8 21a3 3 0 0 1-4.2-4.2l3-3 4.2 4.2zM9.5 14.5 17 4l3 3-10.5 7.5M14 6.5l3.5 3.5"/></svg>Badminton</a><a href="/sport/tischtennis/"><svg class="i" viewBox="0 0 24 24"><path d="M14.5 4.2a6.3 6.3 0 0 1 0 8.9l-2.7 2.7-6.9-6.9 2.7-2.7a6.3 6.3 0 0 1 6.9-2z"/><path d="m7.4 12.3-3.6 3.6a1.6 1.6 0 0 0 0 2.3l2 2a1.6 1.6 0 0 0 2.3 0l3.6-3.6"/><circle cx="19" cy="18.5" r="2"/></svg>Tischtennis</a></div>
       <div class="trust rv">
-        <span><svg class="i"><use href="#check"/></svg>Kostenlos testen</span><span><svg class="i"><use href="#check"/></svg>Ohne Anmeldung</span>
-        <span><svg class="i"><use href="#check"/></svg>Funktioniert offline</span>
-        <span><svg class="i"><use href="#check"/></svg>Web, Android &amp; Windows</span>
+        <span><svg class="i"><use href="#i-check"/></svg>Kostenlos testen</span><span><svg class="i"><use href="#i-check"/></svg>Ohne Anmeldung</span>
+        <span><svg class="i"><use href="#i-check"/></svg>Funktioniert offline</span>
+        <span><svg class="i"><use href="#i-check"/></svg>Web, Android &amp; Windows</span>
       </div>
     </div>
     <div class="stage rv" aria-hidden="true">
@@ -334,9 +117,9 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--tx2);fon
         <div class="wrow">Feld 2<div class="wbar"><i style="--w:48%">10:00 – 10:45</i></div></div>
       </div>
       <ul class="rv">
-        <li><span class="tick"><svg class="i"><use href="#check"/></svg></span><span><b>Feste Anzahl Spiele pro Team</b> – z. B. jedes Team spielt genau 4 Gruppenspiele, fair verteilt.</span></li>
-        <li><span class="tick"><svg class="i"><use href="#check"/></svg></span><span><b>Spielzeit automatisch</b> – die App wählt die längste Spieldauer, die noch in die Hallenzeit passt.</span></li>
-        <li><span class="tick"><svg class="i"><use href="#check"/></svg></span><span><b>Sofort sichtbar, ob’s passt</b> – mit Vorschlägen, wenn es zu knapp wird.</span></li>
+        <li><span class="tick"><svg class="i"><use href="#i-check"/></svg></span><span><b>Feste Anzahl Spiele pro Team</b> – z. B. jedes Team spielt genau 4 Gruppenspiele, fair verteilt.</span></li>
+        <li><span class="tick"><svg class="i"><use href="#i-check"/></svg></span><span><b>Spielzeit automatisch</b> – die App wählt die längste Spieldauer, die noch in die Hallenzeit passt.</span></li>
+        <li><span class="tick"><svg class="i"><use href="#i-check"/></svg></span><span><b>Sofort sichtbar, ob’s passt</b> – mit Vorschlägen, wenn es zu knapp wird.</span></li>
       </ul>
     </div>
     <div class="usp-v rv"><div class="phone"><img src="/img/ph_04_zeit.webp" alt="Turnierprofi: Hallenzeit pro Feld und feste Anzahl Spiele pro Team einstellen" width="540" height="960" loading="lazy"></div></div>
@@ -351,29 +134,29 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--tx2);fon
     </div>
     <div class="feat">
       <article class="fc big rv">
-        <div><div class="ico"><svg class="i"><use href="#pitch"/></svg></div><h3 class="h3">Mehrere Felder, ein Spielplan</h3><p>Gruppen laufen parallel auf mehreren Feldern – ohne Doppelbelegung, mit Pausen zwischen den Spielen und sauberer Reihenfolge. Bis zu 8 Felder und 64 Teams.</p></div>
+        <div><div class="ico"><svg class="i"><use href="#i-pitch"/></svg></div><h3 class="h3">Mehrere Felder, ein Spielplan</h3><p>Gruppen laufen parallel auf mehreren Feldern – ohne Doppelbelegung, mit Pausen zwischen den Spielen und sauberer Reihenfolge. Bis zu 8 Felder und 64 Teams.</p></div>
         <img src="/img/pc_06_plan.webp" alt="Spielplan mit zwei Feldern in Turnierprofi" width="1600" height="1000" loading="lazy">
       </article>
-      <article class="fc rv"><div class="ico"><svg class="i"><use href="#trophy"/></svg></div><h3 class="h3">Gruppen, Liga, K.-o.</h3><p>Gruppenphase mit Halbfinale, Finale und Platzierungsspielen, Liga „jeder gegen jeden“ oder reines K.-o.-System mit Freilosen.</p></article>
-      <article class="fc rv"><div class="ico"><svg class="i"><use href="#clock"/></svg></div><h3 class="h3">Live-Uhr &amp; Verspätung</h3><p>Spieluhr mit Countdown und Abpfiff-Signal. Läuft es hinterher, verschiebst du den Rest mit einem Tipp um ein paar Minuten.</p></article>
-      <article class="fc rv"><div class="ico"><svg class="i"><use href="#table"/></svg></div><h3 class="h3">Tabellen in Echtzeit</h3><p>Punkte, Tore, Tordifferenz und direkter Vergleich – die Finalrunde füllt sich von selbst, sobald eine Gruppe fertig ist.</p></article>
-      <article class="fc rv"><div class="ico"><svg class="i"><use href="#target"/></svg></div><h3 class="h3">Elfmeterschießen</h3><p>Unentschieden in der K.-o.-Runde? Das Elfmeterschießen wird direkt im Ergebnis erfasst.</p></article>
-      <article class="fc rv"><div class="ico"><svg class="i"><use href="#tv"/></svg></div><h3 class="h3">Beamer-Ansicht</h3><p>Große Anzeige für Leinwand oder Fernseher in der Halle: laufende Spiele, nächste Partien und Tabellen – aktualisiert sich selbst.</p></article>
+      <article class="fc rv"><div class="ico"><svg class="i"><use href="#i-trophy"/></svg></div><h3 class="h3">Gruppen, Liga, K.-o.</h3><p>Gruppenphase mit Halbfinale, Finale und Platzierungsspielen, Liga „jeder gegen jeden“ oder reines K.-o.-System mit Freilosen.</p></article>
+      <article class="fc rv"><div class="ico"><svg class="i"><use href="#i-clock"/></svg></div><h3 class="h3">Live-Uhr &amp; Verspätung</h3><p>Spieluhr mit Countdown und Abpfiff-Signal. Läuft es hinterher, verschiebst du den Rest mit einem Tipp um ein paar Minuten.</p></article>
+      <article class="fc rv"><div class="ico"><svg class="i"><use href="#i-table"/></svg></div><h3 class="h3">Tabellen in Echtzeit</h3><p>Punkte, Tore, Tordifferenz und direkter Vergleich – die Finalrunde füllt sich von selbst, sobald eine Gruppe fertig ist.</p></article>
+      <article class="fc rv"><div class="ico"><svg class="i"><use href="#i-target"/></svg></div><h3 class="h3">Elfmeterschießen</h3><p>Unentschieden in der K.-o.-Runde? Das Elfmeterschießen wird direkt im Ergebnis erfasst.</p></article>
+      <article class="fc rv"><div class="ico"><svg class="i"><use href="#i-tv"/></svg></div><h3 class="h3">Beamer-Ansicht</h3><p>Große Anzeige für Leinwand oder Fernseher in der Halle: laufende Spiele, nächste Partien und Tabellen – aktualisiert sich selbst.</p></article>
       <article class="fc big rv">
-        <div><div class="ico"><svg class="i"><use href="#live"/></svg></div><h3 class="h3">Live für alle in der Halle</h3><p>Ein Link oder QR-Code genügt: Schiris tragen Tore auf dem eigenen Handy ein, Eltern und Fans sehen Spielplan, Ergebnisse und Tabellen in Echtzeit – ohne App, ohne Anmeldung.</p></div>
+        <div><div class="ico"><svg class="i"><use href="#i-live"/></svg></div><h3 class="h3">Live für alle in der Halle</h3><p>Ein Link oder QR-Code genügt: Schiris tragen Tore auf dem eigenen Handy ein, Eltern und Fans sehen Spielplan, Ergebnisse und Tabellen in Echtzeit – ohne App, ohne Anmeldung.</p></div>
         <img src="/img/pc_09_beamer.webp" alt="Beamer-Ansicht von Turnierprofi mit laufenden Spielen und Tabellen" width="1600" height="1000" loading="lazy">
       </article>
-      <article class="fc rv"><div class="ico"><svg class="i"><use href="#users"/></svg></div><h3 class="h3">Torschützen &amp; Kader</h3><p>Spieler pro Team eintragen, beim Tor antippen, wer getroffen hat – die Torschützenliste läuft live mit, auch auf dem Beamer.</p></article>
-      <article class="fc rv"><div class="ico"><svg class="i"><use href="#image"/></svg></div><h3 class="h3">Logos &amp; Sponsoren</h3><p>Vereinslogo, Team-Logos und Sponsoren erscheinen auf Beamer, Zuschauer-Link und Ausdruck – Werbefläche für eure Partner.</p></article>
-      <article class="fc rv"><div class="ico"><svg class="i"><use href="#camera"/></svg></div><h3 class="h3">Siegerfoto</h3><p>Zum Schluss das Foto mit Pokal hochladen – es erscheint bei der Siegerehrung, auf dem Beamer und für alle Zuschauer.</p></article>
-      <article class="fc rv"><div class="ico"><svg class="i"><use href="#wifi"/></svg></div><h3 class="h3">Offline in der Halle</h3><p>Kein Netz in der Turnhalle? Planung, Uhr und Ergebnisse funktionieren trotzdem. Alles wird automatisch auf dem Gerät gespeichert.</p></article>
-      <article class="fc rv"><div class="ico"><svg class="i"><use href="#lock"/></svg></div><h3 class="h3">Ohne Konto, mit Schutz</h3><p>Kein Login, keine E-Mail. Schiri-Links sind geheim, nur Schiris können Ergebnisse eintragen – und du kannst sie jederzeit erneuern.</p></article>
-      <article class="fc rv"><div class="ico"><svg class="i"><use href="#print"/></svg></div><h3 class="h3">Drucken &amp; Teilen</h3><p>Spielplan als Aushang drucken, als Text in WhatsApp teilen oder das ganze Turnier als Datei sichern und weitergeben.</p></article>
+      <article class="fc rv"><div class="ico"><svg class="i"><use href="#i-users"/></svg></div><h3 class="h3">Torschützen &amp; Kader</h3><p>Spieler pro Team eintragen, beim Tor antippen, wer getroffen hat – die Torschützenliste läuft live mit, auch auf dem Beamer.</p></article>
+      <article class="fc rv"><div class="ico"><svg class="i"><use href="#i-image"/></svg></div><h3 class="h3">Logos &amp; Sponsoren</h3><p>Vereinslogo, Team-Logos und Sponsoren erscheinen auf Beamer, Zuschauer-Link und Ausdruck – Werbefläche für eure Partner.</p></article>
+      <article class="fc rv"><div class="ico"><svg class="i"><use href="#i-camera"/></svg></div><h3 class="h3">Siegerfoto</h3><p>Zum Schluss das Foto mit Pokal hochladen – es erscheint bei der Siegerehrung, auf dem Beamer und für alle Zuschauer.</p></article>
+      <article class="fc rv"><div class="ico"><svg class="i"><use href="#i-wifi"/></svg></div><h3 class="h3">Offline in der Halle</h3><p>Kein Netz in der Turnhalle? Planung, Uhr und Ergebnisse funktionieren trotzdem. Alles wird automatisch auf dem Gerät gespeichert.</p></article>
+      <article class="fc rv"><div class="ico"><svg class="i"><use href="#i-lock"/></svg></div><h3 class="h3">Ohne Konto, mit Schutz</h3><p>Kein Login, keine E-Mail. Schiri-Links sind geheim, nur Schiris können Ergebnisse eintragen – und du kannst sie jederzeit erneuern.</p></article>
+      <article class="fc rv"><div class="ico"><svg class="i"><use href="#i-print"/></svg></div><h3 class="h3">Drucken &amp; Teilen</h3><p>Spielplan als Aushang drucken, als Text in WhatsApp teilen oder das ganze Turnier als Datei sichern und weitergeben.</p></article>
     </div>
   </div>
 </section>
 
-<section class="sec live" id="live">
+<section class="sec live" id="live-modus">
   <div class="wrap">
     <div class="sec-h">
       <div><div class="eyebrow rv">Live-Modus</div><h2 class="h2 rv">Ein Turnier.<br><span class="acc">Drei Blickwinkel.</span></h2></div>
@@ -393,11 +176,11 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--tx2);fon
       <div><div class="eyebrow rv">Sportarten</div><h2 class="h2 rv">Nicht nur<br><span class="acc">Fußball.</span></h2></div>
       <p class="lead rv">Sportart wählen – Wertung, Spielzeiten, Tiebreaker und Entscheidung in der K.-o.-Runde stellen sich passend ein. Von Tore bis Sätze.</p>
     </div>
-    <div class="sgrid"><div class="sc rv"><b>Fußball</b><small>Hallen- und Rasenturniere, Elfmeterschießen</small></div><div class="sc rv"><b>Futsal</b><small>Sechsmeterschießen, eigene Spielzeiten</small></div><div class="sc rv"><b>Handball</b><small>2 Punkte pro Sieg, 7-Meter-Werfen</small></div><div class="sc rv"><b>Hallenhockey</b><small>Penalty-Schießen in der K.-o.-Runde</small></div><div class="sc rv"><b>Basketball</b><small>+1/+2/+3, keine Unentschieden</small></div><div class="sc rv"><b>Volleyball</b><small>Sätze, Ballpunkte, DVV-Wertung</small></div><div class="sc rv"><b>Beachvolleyball</b><small>2 Gewinnsätze bis 21</small></div><div class="sc rv"><b>Padel</b><small>Sätze & Spiele, Americano/Mexicano</small></div><div class="sc rv"><b>Tennis</b><small>Sätze, Spiele, Americano</small></div><div class="sc rv"><b>Badminton</b><small>Sätze bis 21</small></div><div class="sc rv"><b>Tischtennis</b><small>Sätze bis 11</small></div></div>
+    <div class="sgrid"><a class="scard rv" href="/sport/fussball/"><img src="/img/sport/fussball.svg" alt="Fußball-Spielfeld" loading="lazy"><div><b><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m12 7.2 4.3 3.1-1.6 5H9.3l-1.6-5z"/><path d="M12 7.2V2.6M16.3 10.3l4.3-1.5M14.7 15.3l2.7 3.7M9.3 15.3l-2.7 3.7M7.7 10.3 3.4 8.8"/></svg>Fußball</b><small>Hallencup, Rasen-Turnier, Jugend-Cup</small><span class="more">Mehr erfahren →</span></div></a><a class="scard rv" href="/sport/futsal/"><img src="/img/sport/futsal.svg" alt="Futsal-Spielfeld" loading="lazy"><div><b><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m12 7.2 4.3 3.1-1.6 5H9.3l-1.6-5z"/><path d="M12 7.2V2.6M16.3 10.3l4.3-1.5M14.7 15.3l2.7 3.7M9.3 15.3l-2.7 3.7M7.7 10.3 3.4 8.8"/></svg>Futsal</b><small>Futsal-Turniere mit Sechsmeterschießen</small><span class="more">Mehr erfahren →</span></div></a><a class="scard rv" href="/sport/handball/"><img src="/img/sport/handball.svg" alt="Handball-Spielfeld" loading="lazy"><div><b><svg class="i" viewBox="0 0 24 24"><circle cx="15.5" cy="5" r="2.3"/><path d="M9 21l2-6-3-3 2-5 4 2 3 4M6 11l4-4"/></svg>Handball</b><small>Kleinfeld- und Hallen-Handball</small><span class="more">Mehr erfahren →</span></div></a><a class="scard rv" href="/sport/hockey/"><img src="/img/sport/hockey.svg" alt="Hallenhockey-Spielfeld" loading="lazy"><div><b><svg class="i" viewBox="0 0 24 24"><path d="M14 3 8.5 18.5a2 2 0 0 1-1.9 1.3H3.5"/><circle cx="17" cy="19" r="2"/></svg>Hallenhockey</b><small>Hallenhockey-Turniere</small><span class="more">Mehr erfahren →</span></div></a><a class="scard rv" href="/sport/basketball/"><img src="/img/sport/basketball.svg" alt="Basketball-Spielfeld" loading="lazy"><div><b><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5v19M5.5 5.2c3 2.4 3 11.2 0 13.6M18.5 5.2c-3 2.4-3 11.2 0 13.6"/></svg>Basketball</b><small>3x3 und 5x5 Turniere</small><span class="more">Mehr erfahren →</span></div></a><a class="scard rv" href="/sport/volleyball/"><img src="/img/sport/volleyball.svg" alt="Volleyball-Spielfeld" loading="lazy"><div><b><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5c-1 4.5.5 7 3.5 9.5M21.2 9.5c-4 .3-6.8 2-8.2 5.3M5 18.6c2-3.7 4.8-5.6 9-5.2M12 12 3.4 8.2"/></svg>Volleyball</b><small>Hallen-Volleyball mit Satzwertung</small><span class="more">Mehr erfahren →</span></div></a><a class="scard rv" href="/sport/beach/"><img src="/img/sport/beach.svg" alt="Beachvolleyball-Spielfeld" loading="lazy"><div><b><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5c-1 4.5.5 7 3.5 9.5M21.2 9.5c-4 .3-6.8 2-8.2 5.3M5 18.6c2-3.7 4.8-5.6 9-5.2M12 12 3.4 8.2"/></svg>Beachvolleyball</b><small>Beach-Turniere im Sand</small><span class="more">Mehr erfahren →</span></div></a><a class="scard rv" href="/sport/padel/"><img src="/img/sport/padel.svg" alt="Padel-Spielfeld" loading="lazy"><div><b><svg class="i" viewBox="0 0 24 24"><path d="M10 3.5h4a4.5 4.5 0 0 1 4.5 4.5v3.2a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5V8A4.5 4.5 0 0 1 10 3.5z"/><path d="M10.5 16.2v4.3h3v-4.3"/><circle cx="10" cy="8.5" r=".7"/><circle cx="14" cy="8.5" r=".7"/><circle cx="12" cy="11.5" r=".7"/></svg>Padel</b><small>Americano, Mexicano und klassische Turniere</small><span class="more">Mehr erfahren →</span></div></a><a class="scard rv" href="/sport/tennis/"><img src="/img/sport/tennis.svg" alt="Tennis-Spielfeld" loading="lazy"><div><b><svg class="i" viewBox="0 0 24 24"><ellipse cx="9.5" cy="9.5" rx="6" ry="6.5" transform="rotate(-45 9.5 9.5)"/><path d="m13.8 13.8 6 6M7 7l5 5M10 6l-4 4"/><circle cx="19" cy="5" r="1.6"/></svg>Tennis</b><small>Doppel-Cups, Vereinsmeisterschaft, Americano</small><span class="more">Mehr erfahren →</span></div></a><a class="scard rv" href="/sport/badminton/"><img src="/img/sport/badminton.svg" alt="Badminton-Spielfeld" loading="lazy"><div><b><svg class="i" viewBox="0 0 24 24"><path d="M8 21a3 3 0 0 1-4.2-4.2l3-3 4.2 4.2zM9.5 14.5 17 4l3 3-10.5 7.5M14 6.5l3.5 3.5"/></svg>Badminton</b><small>Einzel- und Doppelturniere</small><span class="more">Mehr erfahren →</span></div></a><a class="scard rv" href="/sport/tischtennis/"><img src="/img/sport/tischtennis.svg" alt="Tischtennis-Spielfeld" loading="lazy"><div><b><svg class="i" viewBox="0 0 24 24"><path d="M14.5 4.2a6.3 6.3 0 0 1 0 8.9l-2.7 2.7-6.9-6.9 2.7-2.7a6.3 6.3 0 0 1 6.9-2z"/><path d="m7.4 12.3-3.6 3.6a1.6 1.6 0 0 0 0 2.3l2 2a1.6 1.6 0 0 0 2.3 0l3.6-3.6"/><circle cx="19" cy="18.5" r="2"/></svg>Tischtennis</b><small>Vereins- und Hobbyturniere</small><span class="more">Mehr erfahren →</span></div></a></div>
     <div class="padel rv">
       <div><div class="eyebrow" style="margin-bottom:14px">Neu für Padel &amp; Tennis</div><h3 class="h2" style="font-size:clamp(34px,4vw,54px)">Americano &amp; <span class="acc">Mexicano</span></h3>
       <p class="lead" style="margin-top:16px">Einzelspieler melden sich an, die App lost jede Runde neue Doppel aus – fair verteilt, mit wenig Wiederholungen. Bei Mexicano spielen nach jeder Runde Gleichstarke zusammen. Punkte zählen für jeden Spieler einzeln, die Rangliste läuft live auf dem Handy und am Beamer.</p></div>
-      <ul class="plist2"><li><svg class="i"><use href="#check"/></svg>Partner-Rotation automatisch</li><li><svg class="i"><use href="#check"/></svg>Pausen gerecht verteilt</li><li><svg class="i"><use href="#check"/></svg>Spiel bis 16, 24 oder 32 Punkte</li><li><svg class="i"><use href="#check"/></svg>Mehrere Courts gleichzeitig</li></ul>
+      <ul class="plist2"><li><svg class="i"><use href="#i-check"/></svg>Partner-Rotation automatisch</li><li><svg class="i"><use href="#i-check"/></svg>Pausen gerecht verteilt</li><li><svg class="i"><use href="#i-check"/></svg>Spiel bis 16, 24 oder 32 Punkte</li><li><svg class="i"><use href="#i-check"/></svg>Mehrere Courts gleichzeitig</li><li><a class="btn btn-g btn-sm" href="/sport/padel/">Mehr zu Padel →</a></li></ul>
     </div>
   </div>
 </section>
@@ -417,7 +200,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--tx2);fon
     <div class="price two">
       <div class="pc rv"><b class="pn">Padel-Event</b><div class="pp">7,99 €<small>einmalig</small></div><ul><li>1 Americano oder Mexicano</li><li>bis 32 Spieler</li><li>Live-Rangliste &amp; Beamer</li></ul><a class="btn btn-g" href="/app/">Event planen</a></div>
       <div class="pc rv"><b class="pn">Padel-Club</b><div class="pp">99 €<small>/ Jahr</small></div><ul><li>Unbegrenzt viele Events &amp; Turniere</li><li>Club-Logo &amp; Sponsoren</li><li>Alle Sportarten inklusive</li></ul><a class="btn btn-g" href="mailto:support@majlisplay.de?subject=Turnierprofi%20Padel-Club">Club-Abo anfragen</a></div>
-      <div class="offer2 rv"><svg class="i"><use href="#trophy"/></svg><div><b>Gründerpreis</b><p>Die ersten 100 Vereine bekommen das Vereins-Abo für <b>39 € im Jahr</b> – dauerhaft. Wer schon ein Turnier gekauft hat, bekommt den Preis aufs Abo angerechnet.</p></div></div>
+      <div class="offer2 rv"><svg class="i"><use href="#i-trophy"/></svg><div><b>Gründerpreis</b><p>Die ersten 100 Vereine bekommen das Vereins-Abo für <b>39 € im Jahr</b> – dauerhaft. Wer schon ein Turnier gekauft hat, bekommt den Preis aufs Abo angerechnet.</p></div></div>
     </div>
     <p class="rv" style="color:var(--mut);font-size:14px;margin-top:18px">Alle Preise inkl. MwSt. Das Abo verlängert sich jährlich und ist jederzeit zum Laufzeitende kündbar.</p>
   </div>
@@ -427,7 +210,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--tx2);fon
   <div class="wrap">
     <div class="sec-h">
       <div><div class="eyebrow rv">So geht’s</div><h2 class="h2 rv">In vier Schritten<br><span class="acc">zum Anpfiff.</span></h2></div>
-      <a class="btn btn-p rv" href="/app/">Jetzt ausprobieren<svg class="i"><use href="#arrow"/></svg></a>
+      <a class="btn btn-p rv" href="/app/">Jetzt ausprobieren<svg class="i"><use href="#i-arrow"/></svg></a>
     </div>
     <div class="steps">
       <div class="step rv"><h3 class="h3">Teams eintragen</h3><p>Namen eintippen oder eine Liste einfügen. Die Reihenfolge ist deine Setzliste.</p></div>
@@ -481,17 +264,17 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--tx2);fon
   </div>
 </section>
 
-<section class="sec" id="download" style="padding-top:40px">
+<section class="sec" id="apps" style="padding-top:40px">
   <div class="wrap">
     <div class="sec-h">
       <div><div class="eyebrow rv">Download</div><h2 class="h2 rv">Läuft da,<br><span class="acc">wo du bist.</span></h2></div>
       <p class="lead rv">Am schnellsten geht’s im Browser – ohne Installation. Für den Turniertag gibt’s Turnierprofi auch als App.</p>
     </div>
     <div class="dl">
-      <div class="dc hl rv"><div class="ico"><svg class="i"><use href="#globe"/></svg></div><h3 class="h3">Web-App</h3><p>Läuft in jedem aktuellen Browser auf Handy, Tablet und PC. Lässt sich mit einem Tipp auf dem Startbildschirm installieren.</p><a class="btn btn-p" href="/app/">Im Browser öffnen</a><small>Chrome, Safari, Edge, Firefox</small></div>
-      <div class="dc rv"><div class="ico"><svg class="i"><use href="#android"/></svg></div><h3 class="h3">Android</h3><p>Die App für Android-Handys und -Tablets (ab Android 7). Im Google Play Store bald verfügbar.</p><a class="btn btn-g" href="/download/Turnierprofi-1.2.0.apk" download><svg class="i"><use href="#download"/></svg>APK laden</a><small>Version 1.2.0 · 1,5 MB</small></div>
-      <div class="dc rv"><div class="ico"><svg class="i"><use href="#win"/></svg></div><h3 class="h3">Windows <span class="soon">Bald</span></h3><p>Eigenes Fenster, perfekt für den Laptop an der Turnierleitung oder am Beamer. Bis dahin: Web-App in Chrome oder Edge über „Installieren“ einrichten.</p><a class="btn btn-g" href="/app/">Web-App installieren</a><small>Windows 10 und 11</small></div>
-      <div class="dc rv"><div class="ico"><svg class="i"><use href="#apple"/></svg></div><h3 class="h3">iPhone &amp; iPad <span class="soon">Bald</span></h3><p>Die App für den App Store ist in Arbeit. Schon jetzt: In Safari öffnen, „Teilen“ und „Zum Home-Bildschirm“ wählen.</p><a class="btn btn-g" href="/app/">In Safari öffnen</a><small>iOS 15 oder neuer</small></div>
+      <div class="dc hl rv"><div class="ico"><svg class="i"><use href="#i-globe"/></svg></div><h3 class="h3">Web-App</h3><p>Läuft in jedem aktuellen Browser auf Handy, Tablet und PC. Lässt sich mit einem Tipp auf dem Startbildschirm installieren.</p><a class="btn btn-p" href="/app/">Im Browser öffnen</a><small>Chrome, Safari, Edge, Firefox</small></div>
+      <div class="dc rv"><div class="ico"><svg class="i"><use href="#i-android"/></svg></div><h3 class="h3">Android</h3><p>Die App für Android-Handys und -Tablets (ab Android 7). Im Google Play Store bald verfügbar.</p><a class="btn btn-g" href="/download/Turnierprofi-1.3.0.apk" download><svg class="i"><use href="#i-download"/></svg>APK laden</a><small>Version 1.3.0 · 1,7 MB</small></div>
+      <div class="dc rv"><div class="ico"><svg class="i"><use href="#i-win"/></svg></div><h3 class="h3">Windows <span class="soon">Bald</span></h3><p>Eigenes Fenster, perfekt für den Laptop an der Turnierleitung oder am Beamer. Bis dahin: Web-App in Chrome oder Edge über „Installieren“ einrichten.</p><a class="btn btn-g" href="/app/">Web-App installieren</a><small>Windows 10 und 11</small></div>
+      <div class="dc rv"><div class="ico"><svg class="i"><use href="#i-apple"/></svg></div><h3 class="h3">iPhone &amp; iPad <span class="soon">Bald</span></h3><p>Die App für den App Store ist in Arbeit. Schon jetzt: In Safari öffnen, „Teilen“ und „Zum Home-Bildschirm“ wählen.</p><a class="btn btn-g" href="/app/">In Safari öffnen</a><small>iOS 15 oder neuer</small></div>
     </div>
   </div>
 </section>
@@ -517,7 +300,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--tx2);fon
   <div class="cta rv">
     <h2 class="h2">Bereit für den<br><span class="acc">Anpfiff?</span></h2>
     <p class="lead">Dein nächstes Turnier ist in zwei Minuten geplant. Ohne Anmeldung, direkt im Browser.</p>
-    <div class="hero-cta"><a class="btn btn-p" href="/app/">Turnier planen<svg class="i"><use href="#arrow"/></svg></a><a class="btn btn-g" href="#download">Alle Downloads</a></div>
+    <div class="hero-cta"><a class="btn btn-p" href="/app/">Turnier planen<svg class="i"><use href="#i-arrow"/></svg></a><a class="btn btn-g" href="#apps">Alle Downloads</a></div>
   </div>
 </div>
 </main>
@@ -525,10 +308,10 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--tx2);fon
 <footer>
   <div class="wrap">
     <div class="ft">
-      <div><a class="logo" href="#top" style="padding:0;margin-bottom:16px"><span class="mark"><svg class="i"><use href="#ball"/></svg></span>Turnierprofi</a><p style="margin:0;max-width:320px">Der Turnierplaner für Fußball in Halle und auf dem Platz. Entwickelt in Hamburg.</p></div>
-      <div><h4>Produkt</h4><a href="#funktionen">Funktionen</a><a href="#live">Live &amp; Schiri</a><a href="#download">Download</a><a href="/app/">App öffnen</a></div>
-      <div><h4>Hilfe</h4><a href="#faq">FAQ</a><a href="mailto:support@majlisplay.de">Support</a></div>
-      <div><h4>Rechtliches</h4><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></div>
+      <div><a class="logo" href="/" style="padding:0;margin-bottom:16px"><img src="/img/icon-192.png" alt="" width="38" height="38" class="logo-i">Turnierprofi</a><p style="margin:0;max-width:320px">Der Turnierplaner für Fußball, Handball, Volleyball, Padel und mehr. Entwickelt in Hamburg.</p></div>
+      <div><h4>Sportarten</h4><a href="/sport/fussball/">Fußball</a><a href="/sport/futsal/">Futsal</a><a href="/sport/handball/">Handball</a><a href="/sport/hockey/">Hallenhockey</a><a href="/sport/basketball/">Basketball</a><a href="/sport/volleyball/">Volleyball</a></div>
+      <div><h4>&nbsp;</h4><a href="/sport/beach/">Beachvolleyball</a><a href="/sport/padel/">Padel</a><a href="/sport/tennis/">Tennis</a><a href="/sport/badminton/">Badminton</a><a href="/sport/tischtennis/">Tischtennis</a></div>
+      <div><h4>Turnierprofi</h4><a href="/#preise">Preise</a><a href="/#faq">FAQ</a><a href="/app/">App öffnen</a><a href="mailto:support@majlisplay.de">Support</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></div>
     </div>
     <div class="copy"><span>© 2026 AAN Consulting GmbH</span><span>turnierprofi.de</span></div>
   </div>
@@ -540,16 +323,29 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;color:var(--tx2);fon
   function sc() { nav.classList.toggle('s', scrollY > 10); }
   addEventListener('scroll', sc, { passive: true }); sc();
   b.addEventListener('click', function () { var o = nav.classList.toggle('open'); b.setAttribute('aria-expanded', o); });
-  document.querySelectorAll('#navl a').forEach(function (a) { a.addEventListener('click', function () { nav.classList.remove('open'); b.setAttribute('aria-expanded', false); }); });
+  var dd = document.querySelector('.dd'), ddb = document.querySelector('.dd-b');
+  ddb.addEventListener('click', function (e) { e.stopPropagation(); var o = dd.classList.toggle('open'); ddb.setAttribute('aria-expanded', o); });
+  document.addEventListener('click', function (e) { if (!dd.contains(e.target)) { dd.classList.remove('open'); ddb.setAttribute('aria-expanded', false); } });
+  // Sprungmarken: genau unter die Kopfzeile scrollen, auch wenn Bilder noch nachladen
+  document.querySelectorAll('a[href*="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var u = new URL(a.href, location.href); if (u.pathname !== location.pathname || !u.hash) return;
+      var t = document.getElementById(u.hash.slice(1)); if (!t) return;
+      e.preventDefault(); nav.classList.remove('open'); dd.classList.remove('open');
+      var go = function (sm) { var y = t.getBoundingClientRect().top + scrollY - 76; scrollTo({ top: y, behavior: sm ? 'smooth' : 'auto' }); };
+      go(true); setTimeout(function () { go(false); }, 700); history.replaceState(null, '', u.hash);
+    });
+  });
+  if (location.hash) { var t0 = document.getElementById(location.hash.slice(1)); if (t0) setTimeout(function () { scrollTo(0, t0.getBoundingClientRect().top + scrollY - 76); }, 300); }
   var els = document.querySelectorAll('.rv');
   if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px', threshold: .08 });
-    els.forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px', threshold: .05 });
+    els.forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 60 + 'ms'; io.observe(el); });
   } else els.forEach(function (el) { el.classList.add('in'); });
   document.querySelectorAll('.gtabs button').forEach(function (bt) {
     bt.addEventListener('click', function () {
       document.querySelectorAll('.gtabs button').forEach(function (x) { x.classList.toggle('on', x === bt); x.setAttribute('aria-selected', x === bt); });
-      document.getElementById('g-ph').hidden = bt.dataset.g !== 'ph'; document.getElementById('g-pc').hidden = bt.dataset.g !== 'pc';
+      document.querySelectorAll('[data-gal]').forEach(function (g) { g.hidden = g.dataset.gal !== bt.dataset.g; });
     });
   });
 })();

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <radialGradient id="bg" cx="70%" cy="20%" r="95%"><stop offset="0" stop-color="#0f2b5c"/><stop offset="1" stop-color="#050c1d"/></radialGradient>
+ <radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#9fd0ff" stop-opacity=".55"/><stop offset="1" stop-color="#9fd0ff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+ <filter id="blur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="700" fill="url(#bg)"/>
+<rect x="230" y="170" width="740" height="380" rx="6" fill="#1f4fa0"/>
+<g fill="none" stroke="#fff" stroke-opacity=".88" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="230" y="170" width="740" height="380" rx="4"/><path d="M230 360.0H970" stroke-width="3"/><path d="M600.0 140V580" stroke="#fff" stroke-width="10"/><path d="M600.0 140V580" stroke="#111" stroke-width="3" stroke-dasharray="4 6"/><g transform="translate(807.2 400.0) rotate(-25)"><circle r="70" fill="#d23b3b" stroke="#111" stroke-width="6"/><rect x="-14" y="60" width="28" height="90" rx="10" fill="#c79a5d" stroke="#111" stroke-width="4"/></g><g transform="translate(466.8 300.0)"><circle r="32" fill="url(#gl)" filter="url(#blur)"/><circle r="16" fill="#ffffff"/></g></g>
+<rect width="1200" height="700" fill="url(#sh)"/>
+</svg>

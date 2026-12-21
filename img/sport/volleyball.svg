@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <radialGradient id="bg" cx="70%" cy="20%" r="95%"><stop offset="0" stop-color="#163b6e"/><stop offset="1" stop-color="#071427"/></radialGradient>
+ <radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+ <filter id="blur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="700" fill="url(#bg)"/>
+<rect x="140" y="75" width="920" height="550" fill="#2a6dc0"/><rect x="210" y="130" width="780" height="440" fill="#f0a040"/>
+<g fill="none" stroke="#fff" stroke-opacity=".88" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="210" y="130" width="780" height="440" rx="4"/><path d="M470.0 130V570M730.0 130V570"/><path d="M600.0 90V610" stroke="#fff" stroke-width="12" stroke-opacity=".95"/><path d="M600.0 90V610" stroke="#1b1b1b" stroke-width="4" stroke-dasharray="6 8"/><g transform="translate(444.0 290.0)"><circle r="60" fill="url(#gl)" filter="url(#blur)"/><circle r="30" fill="#f7f4ea"/><path d="M-26 -10C-10 -22 12 -20 26 -6M-20 18C-6 2 2 -14 -2 -28M4 28C8 10 20 2 28 4" fill="none" stroke="#111" stroke-opacity=".6" stroke-width="3"/></g><circle cx="444.0" cy="290.0" r="30" fill="none" stroke="#2a6dc0" stroke-width="5" stroke-dasharray="20 40" opacity=".8"/></g>
+<rect width="1200" height="700" fill="url(#sh)"/>
+</svg>

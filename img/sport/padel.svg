@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <radialGradient id="bg" cx="70%" cy="20%" r="95%"><stop offset="0" stop-color="#11306b"/><stop offset="1" stop-color="#050d20"/></radialGradient>
+ <radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#c8ff3d" stop-opacity=".55"/><stop offset="1" stop-color="#c8ff3d" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+ <filter id="blur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="700" fill="url(#bg)"/>
+<rect x="160" y="120" width="880" height="460" fill="#2a5cc4"/>
+<g fill="none" stroke="#fff" stroke-opacity=".88" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="138" y="98" width="924" height="504" rx="10" fill="none" stroke="#bfe3ff" stroke-opacity=".45" stroke-width="10"/><rect x="160" y="120" width="880" height="460" rx="4"/><path d="M320 120V580M880 120V580M320 350.0H880"/><path d="M600.0 110V590" stroke="#fff" stroke-width="10"/><path d="M600.0 110V590" stroke="#111" stroke-width="3" stroke-dasharray="5 7"/><g transform="translate(793.6 310.0) rotate(28)"><rect x="-55" y="-85" width="110" height="140" rx="50" fill="#111a24" stroke="#c8ff3d" stroke-width="6"/><circle cx="-22" cy="-45" r="5" fill="#c8ff3d" opacity=".75"/><circle cx="-22" cy="-20" r="5" fill="#c8ff3d" opacity=".75"/><circle cx="-22" cy="5" r="5" fill="#c8ff3d" opacity=".75"/><circle cx="0" cy="-45" r="5" fill="#c8ff3d" opacity=".75"/><circle cx="0" cy="-20" r="5" fill="#c8ff3d" opacity=".75"/><circle cx="0" cy="5" r="5" fill="#c8ff3d" opacity=".75"/><circle cx="22" cy="-45" r="5" fill="#c8ff3d" opacity=".75"/><circle cx="22" cy="-20" r="5" fill="#c8ff3d" opacity=".75"/><circle cx="22" cy="5" r="5" fill="#c8ff3d" opacity=".75"/><rect x="-14" y="55" width="28" height="70" rx="10" fill="#111a24" stroke="#c8ff3d" stroke-width="6"/></g><g transform="translate(424.0 420.0)"><circle r="40" fill="url(#gl)" filter="url(#blur)"/><circle r="20" fill="#e4ff3a"/><path d="M-17 -10C-6 -4 -6 4 -17 10M17 -10C6 -4 6 4 17 10" fill="none" stroke="#111" stroke-opacity=".6" stroke-width="2.5"/></g></g>
+<rect width="1200" height="700" fill="url(#sh)"/>
+</svg>

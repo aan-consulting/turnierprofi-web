@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://turnierprofi.de/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-<url><loc>https://turnierprofi.de/app/</loc><priority>0.8</priority></url>
-<url><loc>https://turnierprofi.de/impressum.html</loc><priority>0.2</priority></url>
-<url><loc>https://turnierprofi.de/datenschutz.html</loc><priority>0.2</priority></url>
+<url><loc>https://turnierprofi.de/</loc></url>
+<url><loc>https://turnierprofi.de/app/</loc></url>
+<url><loc>https://turnierprofi.de/sport/fussball/</loc></url>
+<url><loc>https://turnierprofi.de/sport/futsal/</loc></url>
+<url><loc>https://turnierprofi.de/sport/handball/</loc></url>
+<url><loc>https://turnierprofi.de/sport/hockey/</loc></url>
+<url><loc>https://turnierprofi.de/sport/basketball/</loc></url>
+<url><loc>https://turnierprofi.de/sport/volleyball/</loc></url>
+<url><loc>https://turnierprofi.de/sport/beach/</loc></url>
+<url><loc>https://turnierprofi.de/sport/padel/</loc></url>
+<url><loc>https://turnierprofi.de/sport/tennis/</loc></url>
+<url><loc>https://turnierprofi.de/sport/badminton/</loc></url>
+<url><loc>https://turnierprofi.de/sport/tischtennis/</loc></url>
+<url><loc>https://turnierprofi.de/impressum.html</loc></url>
+<url><loc>https://turnierprofi.de/datenschutz.html</loc></url>
 </urlset>

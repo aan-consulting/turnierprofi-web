@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <radialGradient id="bg" cx="70%" cy="20%" r="95%"><stop offset="0" stop-color="#123a6b"/><stop offset="1" stop-color="#061226"/></radialGradient>
+ <radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd166" stop-opacity=".55"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+ <filter id="blur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="700" fill="url(#bg)"/>
+<rect x="150" y="110" width="900" height="480" fill="#1f5fae"/><rect x="150" y="110" width="900" height="480" fill="url(#sh)"/><path d="M150 170.0a130 130 0 0 1 130 130v100a130 130 0 0 1 -130 130Z" fill="#f2b33d" opacity=".9"/><path d="M1050 170.0a130 130 0 0 0 -130 130v100a130 130 0 0 0 130 130Z" fill="#f2b33d" opacity=".9"/>
+<g fill="none" stroke="#fff" stroke-opacity=".88" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="150" y="110" width="900" height="480" rx="4"/><path d="M600.0 110V590"/><path d="M150 170.0a130 130 0 0 1 130 130v100a130 130 0 0 1 -130 130"/><path d="M150 115.0a185 185 0 0 1 185 185v100a185 185 0 0 1 -185 185" stroke-dasharray="14 14"/><path d="M300 342.0v16" /><path d="M150 320.0h-18v60h18" stroke-width="4"/><path d="M1050 170.0a130 130 0 0 0 -130 130v100a130 130 0 0 0 130 130"/><path d="M1050 115.0a185 185 0 0 0 -185 185v100a185 185 0 0 0 185 185" stroke-dasharray="14 14"/><path d="M900 342.0v16" /><path d="M1050 320.0h18v60h-18" stroke-width="4"/><g transform="translate(690.0 280.0)"><circle r="56" fill="url(#gl)" filter="url(#blur)"/><circle r="28" fill="#f6f2e8"/><path d="M-24 -8C-8 -4 8 -4 24 -8M-24 8C-8 4 8 4 24 8M0 -26V26" fill="none" stroke="#111" stroke-opacity=".6" stroke-width="3"/></g></g>
+<rect width="1200" height="700" fill="url(#sh)"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <radialGradient id="bg" cx="70%" cy="20%" r="95%"><stop offset="0" stop-color="#6b2a14"/><stop offset="1" stop-color="#1f0a04"/></radialGradient>
+ <radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+ <filter id="blur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="700" fill="url(#bg)"/>
+<rect x="80" y="60" width="1040" height="580" fill="#b5532c"/><rect x="140" y="110" width="920" height="480" fill="#c4603a"/>
+<g fill="none" stroke="#fff" stroke-opacity=".88" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="140" y="110" width="920" height="480" rx="4"/><path d="M140 170H1060M140 530H1060M355 170V530M845 170V530M355 350.0H845M140 350.0h18M1060 350.0h-18"/><path d="M600.0 80V620" stroke="#fff" stroke-width="10"/><path d="M600.0 80V620" stroke="#111" stroke-width="3" stroke-dasharray="5 7"/><g transform="translate(765.6 270.0)"><circle r="40" fill="url(#gl)" filter="url(#blur)"/><circle r="20" fill="#e4ff3a"/><path d="M-17 -10C-6 -4 -6 4 -17 10M17 -10C6 -4 6 4 17 10" fill="none" stroke="#111" stroke-opacity=".6" stroke-width="2.5"/></g></g>
+<rect width="1200" height="700" fill="url(#sh)"/>
+</svg>
