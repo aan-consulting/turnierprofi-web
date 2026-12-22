@@ -20,7 +20,7 @@ SICON = {
     'tischtennis': '<path d="M14.5 4.2a6.3 6.3 0 0 1 0 8.9l-2.7 2.7-6.9-6.9 2.7-2.7a6.3 6.3 0 0 1 6.9-2z"/><path d="m7.4 12.3-3.6 3.6a1.6 1.6 0 0 0 0 2.3l2 2a1.6 1.6 0 0 0 2.3 0l3.6-3.6"/><circle cx="19" cy="18.5" r="2"/>',
 }
 SICON['futsal'] = SICON['fussball']; SICON['beach'] = SICON['volleyball']
-sym = lambda k: f'<svg class="i" viewBox="0 0 24 24">{SICON[k]}</svg>'
+sym = lambda k: f'<img class="sart" src="/img/sport/icon-{k}.svg" alt="" width="64" height="64">'
 
 LOGO = '<img src="/img/icon-192.png" alt="" width="38" height="38" class="logo-i">'
 
@@ -202,7 +202,7 @@ def main():
     s = re.sub(r'<script>\n\(function \(\) \{.*?</script>', lambda m: SCRIPT.strip(), s, flags=re.S)
     s = s.replace('id="live"', 'id="live-modus"').replace('id="download"', 'id="apps"').replace('href="#live"', 'href="#live-modus"').replace('href="#download"', 'href="#apps"')
     # Sportarten-Leiste im Hero
-    strip = '<div class="hstrip rv"><span>Für</span>' + ''.join(f'<a href="/sport/{x["slug"]}/">{sym(x["slug"])}{x["n"]}</a>' for x in SPORTS) + '</div>'
+    strip = '<div class="hstrip rv">' + ''.join(f'<a href="/sport/{x["slug"]}/">{sym(x["slug"])}{x["n"]}</a>' for x in SPORTS) + '</div>'
     s = re.sub(r'<div class="hstrip rv">.*?</div>\n', '', s, flags=re.S)
     s = s.replace('      <div class="trust rv">', strip + '\n      <div class="trust rv">', 1)
     # Sportarten-Abschnitt: Karten mit Bild, Link auf Unterseite
