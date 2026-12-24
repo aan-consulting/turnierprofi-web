@@ -269,3 +269,15 @@ img.sart{width:22px;height:22px;flex:none;filter:drop-shadow(0 2px 3px rgba(0,0,
 .dd img.sart{width:28px;height:28px}
 .oth img.sart{width:20px;height:20px;margin-right:6px;vertical-align:-4px}
 .sp-ic img.sart{width:100%;height:100%;padding:8%}
+/* Joker League */
+.jks{position:relative;overflow:hidden}
+.jks::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 75% 50%,rgba(200,255,61,.10),transparent 70%);pointer-events:none}
+.jks-in{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;position:relative}
+.jks-l{list-style:none;padding:0;margin:22px 0 26px;display:flex;flex-direction:column;gap:12px}
+.jks-l li{display:flex;gap:10px;align-items:flex-start;color:var(--tx2,#c6ccd2)}.jks-l li b{color:var(--tx,#fff)}
+.jks-l svg{width:20px;height:20px;color:var(--acc);flex:none;margin-top:2px}
+.jks-fan{position:relative;height:440px}
+.jks-fan img{position:absolute;left:50%;top:50%;width:250px;height:auto;transform:translate(calc(-50% + var(--x)),-50%) rotate(var(--r));transform-origin:50% 90%;transition:transform .35s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 20px 30px rgba(0,0,0,.55))}
+.jks-fan img:nth-child(3){z-index:3;width:272px}.jks-fan img:nth-child(2),.jks-fan img:nth-child(4){z-index:2}
+.jks-fan:hover img{transform:translate(calc(-50% + var(--x) * 1.18),-54%) rotate(calc(var(--r) * 1.2))}
+@media(max-width:900px){.jks-in{grid-template-columns:1fr}.jks-fan{height:330px}.jks-fan img{width:150px}.jks-fan img:nth-child(3){width:165px}}

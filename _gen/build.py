@@ -117,6 +117,31 @@ def head(title, desc, url, img='/img/og.png'):
 </head>'''
 
 
+JOKER_SEC = """<section class="sec jks" id="joker-league">
+  <div class="wrap jks-in">
+    <div class="jks-t">
+      <div class="eyebrow rv">Neu · nur bei Fußball</div>
+      <h2 class="h2 rv">Joker <span class="acc">League.</span></h2>
+      <p class="lead rv">Jeder Kapitän zieht vor dem Turnier verdeckt einen von 15 Jokern – mit Effekt, nur er sieht seine Karte. Einmal im Turnier darf das Team ihn einsetzen: Doppeltor, Freeze, Elfmeter, Spielstand-Wechsel und mehr.</p>
+      <ul class="jks-l rv">
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Geheim:</b> nur Schiri und Turnierleitung sehen, wer welchen Joker hat.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Automatisch:</b> Doppeltor, Tor-Abzug, Bonuspunkt und Nachspielzeit rechnet die App selbst.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Live aufgedeckt:</b> sobald ein Joker fällt, sehen ihn alle – Handy, Zuschauer-Link und Beamer.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Fair:</b> Zeiten passen sich der Spielzeit an, Veto als Konter, im Finale optional aus.</span></li>
+      </ul>
+      <div class="hero-cta rv"><a class="btn btn-p" href="/app/?sport=fussball">Joker-Turnier starten<svg class="i"><use href="#i-arrow"/></svg></a></div>
+    </div>
+    <div class="jks-fan rv" aria-hidden="true">
+      <img src="/img/joker/back.webp" alt="" style="--r:-24deg;--x:-62%" loading="lazy">
+      <img src="/img/joker/freeze.webp" alt="" style="--r:-12deg;--x:-31%" loading="lazy">
+      <img src="/img/joker/double.webp" alt="" style="--r:0deg;--x:0%" loading="lazy">
+      <img src="/img/joker/swap.webp" alt="" style="--r:12deg;--x:31%" loading="lazy">
+      <img src="/img/joker/pen.webp" alt="" style="--r:24deg;--x:62%" loading="lazy">
+    </div>
+  </div>
+</section>
+"""
+
 def sport_page(s, sprite):
     k = s['slug']; n = s['n']
     others = ''.join(f'<a class="oth" href="/sport/{o["slug"]}/"><img src="/img/sport/{o["slug"]}.svg" alt="" loading="lazy"><span>{sym(o["slug"])}{o["n"]}</span></a>' for o in SPORTS if o['slug'] != k)
@@ -158,7 +183,7 @@ def sport_page(s, sprite):
   </div>
 </section>
 
-<section class="sec">
+{JOKER_SEC if k == 'fussball' else ''}<section class="sec">
   <div class="wrap">
     <div class="sec-h"><div><div class="eyebrow rv">Turnierformen</div><h2 class="h2 rv">Passt zu<br><span class="acc">deinem Turnier.</span></h2></div></div>
     <div class="fmts">{fmts}</div>
@@ -196,6 +221,10 @@ def sport_page(s, sprite):
 def main():
     idx_p = os.path.join(ROOT, 'index.html'); s = open(idx_p, encoding='utf-8').read()
     sprite = open(os.path.join(HERE, 'sprite.html'), encoding='utf-8').read()
+    # Joker League auf der Startseite (vor dem Live-Abschnitt), idempotent
+    s = re.sub(r'<section class="sec jks".*?</section>\n', '', s, flags=re.S)
+    _m = re.search(r'<section[^>]*id="live-modus"', s)
+    if _m: s = s[:_m.start()] + JOKER_SEC + s[_m.start():]
     # Startseite: Kopf, Fuß, Skript ersetzen
     s = re.sub(r'<header class="nav".*?</header>', lambda m: nav('home'), s, flags=re.S)
     s = re.sub(r'<footer>.*?</footer>', lambda m: footer(), s, flags=re.S)
